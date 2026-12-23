@@ -1,0 +1,44 @@
+{
+  "lists": [
+    {
+      "path": "google/google.txt",
+      "type": "text",
+      "url": "https://www.gstatic.com/ipranges/goog.txt"
+    },
+    {
+      "path": "google/google-cloud.txt",
+      "type": "google-cloud",
+      "url": "https://www.gstatic.com/ipranges/cloud.json"
+    },
+    {
+      "path": "ru-government/ru-government.txt",
+      "type": "text",
+      "url": "https://antifilter.network/download/govno.lst"
+    },
+    {
+      "path": "mail.ru/mail.ru.txt",
+      "type": "he-net",
+      "asn": "AS47764"
+    },
+    {
+      "path": "rutube/rutube.txt",
+      "type": "he-net",
+      "asn": "AS207353"
+    },
+    {
+      "path": "valve/valve.txt",
+      "type": "he-net",
+      "asn": "AS32590"
+    },
+    {
+      "path": "vkontakte/vkontakte.txt",
+      "type": "he-net",
+      "asn": "AS47541"
+    },
+    {
+      "path": "yandex/yandex.txt",
+      "type": "he-net",
+      "asn": "AS13238"
+    }
+  ]
+}
